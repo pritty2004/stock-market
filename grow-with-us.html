@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow With Us - Sandip Mishra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Custom CSS for Grow With Us Page */
+        body {
+            font-family: 'Google Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* header/nav stylings removed to avoid conflicts with site header */
+        .banner {
+            background: linear-gradient(135deg, #e8f5e8 0%, #d4edda 100%), url('https://via.placeholder.com/1200x400/1a1a2e/ffd700?text=Grow+With+Us') no-repeat center center;
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #155724;
+        }
+        .banner h1 {
+            font-size: 48px;
+            margin: 0;
+            font-family: 'Rufina', serif;
+        }
+        .content-section {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        .content-section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: 'Rufina', serif;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        .service-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .service-card img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .service-card h3 {
+            font-size: 24px;
+            margin: 20px 0 10px;
+            font-family: 'Rufina', serif;
+        }
+        .service-card p {
+            margin-bottom: 20px;
+        }
+        .cta-section {
+            background-color: #f0f0f0;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            font-family: 'Rufina', serif;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #155724;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #0f3d1b;
+        }
+        .contact-section {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        .contact-content {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+        .contact-form {
+            flex: 1;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 40px 0;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+            margin: 20px;
+        }
+        .footer-section h3 {
+            margin-bottom: 20px;
+            font-family: 'Rufina', serif;
+        }
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+        .footer-section a {
+            color: #155724;
+            text-decoration: none;
+        }
+        .social-links {
+            display: flex;
+            gap: 10px;
+        }
+        .social-links a {
+            color: #155724;
+            font-size: 20px;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+        }
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-content {
+                flex-direction: column;
+            }
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <h1>Grow With Us</h1>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/moti-1.jpg" alt="Global Leader Conferences">
+                    <h3>Global Leader Conferences</h3>
+                    <p>Networking is an integral part of leveraging businesses. A global leader conference is one such opportunity that gives its attendees the golden opportunity to get to know the know-hows of making use of the current business trends to their full potential.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/moti-2.jpg" alt="Motivational Talks and Pep Talks">
+                    <h3>Motivational Talks and Pep Talks</h3>
+                    <p>Doing a good job is easy if you have got the right skills at your disposal. But doing a great job is moving a step further. The thing that is considered an initiator to move that inch closer is Motivation.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/moti-3.jpg" alt="Business Growth Programmes">
+                    <h3>Business Growth Programmes</h3>
+                    <p>For a business to grow, it is not just eminent to focus on the possibilities, but also to look at what are the lackings. Having a progressive and constant approach for a business to grow is a must.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/training.jpg" alt="Sales Trainings">
+                    <h3>Sales Trainings</h3>
+                    <p>Focussing on bad results and pressurizing the sales team won't help at all. Instead try to look what's lacking and how to overcome it. With proper training and guidance the skills of the sales team will improve.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/bgbggb.jpg" alt="Strategy and Goal Setting Sessions">
+                    <h3>Strategy and Goal Setting Sessions</h3>
+                    <p>Focus on what is the ultimate aim of your business and then devise effective strategies for the same. Have your Strategic and Organizational Goals set in place before hand.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/nmnmnmnmnmnmn.jpg" alt="Corporate Trainings">
+                    <h3>Corporate Trainings</h3>
+                    <p>Corporate training is a word given to the list of activities that are incorporated for the betterment of employees' both skills and passion drive. They serve as catalyst for their growth and development.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/ccccccccccccccccc.jpg" alt="Change Management & Organisational Development Interventions">
+                    <h3>Change Management & Organisational Development Interventions</h3>
+                    <p>There are certain goals of an organization or a business. Those can be financial achievement, stakeholders satisfaction or the betterment of experience of employees/customers.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/dealer.jpg" alt="Dealers/Channel Partner Meets">
+                    <h3>Dealers/Channel Partner Meets</h3>
+                    <p>For all the distributors, partners, vendors and stakeholders to come under one roof for analyzing the products or a service performance is a golden opportunity for exponential growth of a business or an organization.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+                <div class="service-card">
+                    <img src="https://pushkarrajthakur.com/wp-content/uploads/2022/07/audience.jpg" alt="Keynote Addresses">
+                    <h3>Keynote Addresses</h3>
+                    <p>Learn to become a keynote speaker who can change the course of the set program within minutes. This ability is within a few and we can train you to master this skill.</p>
+                    <a href="#contact" class="btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Are you looking for some help?</h2>
+            <p>Let us help you! Call now: +91 999 005 9930</p>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Sandip Mishra</h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>✉ hello@sandipmishra.com</p>
+                    <p>☎ +91 90000 00000</p>
+                    <p>📍 New Delhi, India</p>
+                    <div class="social-links">
+                        <a href="https://youtube.com/@officialsandeepmishra?si=SsjChNFHChoHHiYQ" target="_blank" rel="noopener">▶</a>
+                        <a href="https://www.instagram.com/officialsandeepmishra_?igsh=MXdyOHJ2czQ1bGx4aQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">◎</a>
+                        <a href="https://www.facebook.com/share/15WBDT3XVDC/?mibextid=wwXIfr" target="_blank" rel="noopener">f</a>
+                        <a href="https://t.me/officialsandeepmishraa" target="_blank" rel="noopener">✈</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

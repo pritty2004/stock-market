@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#GoSelfMade - Sandip Mishra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Custom CSS for #GoSelfMade Page */
+        /* Using site-wide header, container, and body styles from styles.css */
+        .banner {
+            background: linear-gradient(135deg, #e8f5e8 0%, #d4edda 100%), url('https://via.placeholder.com/1200x400/1a1a2e/ffd700?text=#GoSelfMade') no-repeat center center;
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #155724;
+        }
+        .banner h1 {
+            font-size: 48px;
+            margin: 0;
+            font-family: 'Rufina', serif;
+        }
+        .content-section {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        .content-section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-family: 'Rufina', serif;
+        }
+        .content-grid {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .content-grid img {
+            max-width: 100%;
+            height: auto;
+        }
+        .content-text {
+            flex: 1;
+        }
+        .content-text p {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .reverse {
+            flex-direction: row-reverse;
+        }
+        .cta-section {
+            background-color: #f0f0f0;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            font-family: 'Rufina', serif;
+        }
+        /* Button styles inherited from styles.css */
+        /* Using site-wide footer styles from styles.css */
+        @media (max-width: 768px) {
+            .content-grid {
+                flex-direction: column;
+            }
+            .reverse {
+                flex-direction: column;
+            }
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <h1>#GoSelfMade</h1>
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <section class="content-section">
+        <div class="container">
+            <div class="content-grid">
+                <div class="content-text">
+                    <h2>The #GoSelfMade Movement</h2>
+                    <p>#GoSelfMade is more than just a campaign—it's a revolution in self-empowerment. Launched by Sandip Mishra, this movement is dedicated to inspiring individuals to take control of their destiny and build a life of financial independence and personal fulfillment.</p>
+                    <p>Through #GoSelfMade, we believe that everyone has the potential to become self-sufficient. Our mission is to provide the tools, knowledge, and motivation needed to break free from financial constraints and create sustainable wealth.</p>
+                    <p>Join thousands who have already embarked on this transformative journey. Whether you're an aspiring entrepreneur, a young professional, or someone looking to make a career change, #GoSelfMade has the resources to guide you towards success.</p>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/500x400/1a1a2e/ffd700?text=#GoSelfMade+Campaign" alt="#GoSelfMade Campaign">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-grid reverse">
+                <div class="content-text">
+                    <h2>Key Principles of #GoSelfMade</h2>
+                    <p><strong>Self-Awareness:</strong> Understand your strengths, weaknesses, and true potential to make informed decisions about your future.</p>
+                    <p><strong>Financial Independence:</strong> Learn to manage money wisely, invest smartly, and build wealth that lasts.</p>
+                    <p><strong>Personal Growth:</strong> Develop the mindset and skills necessary to overcome challenges and achieve your goals.</p>
+                    <p><strong>Community Support:</strong> Join a network of like-minded individuals who support and inspire each other on the path to success.</p>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/500x400/1a1a2e/ffd700?text=Key+Principles" alt="Key Principles">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to #GoSelfMade?</h2>
+            <p>Take the first step towards financial freedom and personal success. Join our community and start your journey today.</p>
+            <a href="#contact" class="btn">Join #GoSelfMade</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

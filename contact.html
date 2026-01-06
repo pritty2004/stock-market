@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Sandip Mishra</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-form reveal">
+          <h2>Contact</h2>
+          <form id="contactForm" novalidate>
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" required><div class="error" data-error-for="name"></div></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required><div class="error" data-error-for="email"></div></div>
+            <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" required><div class="error" data-error-for="phone"></div></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea><div class="error" data-error-for="message"></div></div>
+            <button type="submit" class="btn primary">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info reveal">
+          <h3>Reach Sandip</h3>
+          <ul class="contact-list"><li>Email: hello@sandipmishra.com</li><li>Phone: +91-90000-00000</li><li>City: New Delhi, India</li></ul>
+          <div class="social"><a href="https://youtube.com/@officialsandeepmishra?si=SsjChNFHChoHHiYQ" aria-label="YouTube" target="_blank" rel="noopener">▶</a><a href="https://www.instagram.com/officialsandeepmishra_?igsh=MXdyOHJ2czQ1bGx4aQ%3D%3D&utm_source=qr" aria-label="Instagram" target="_blank" rel="noopener">◎</a><a href="https://www.facebook.com/share/15WBDT3XVDC/?mibextid=wwXIfr" aria-label="Facebook" target="_blank" rel="noopener">f</a><a href="https://t.me/officialsandeepmishraa" aria-label="Telegram" target="_blank" rel="noopener">✈</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
